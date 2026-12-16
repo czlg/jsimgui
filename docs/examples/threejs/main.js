@@ -1,4 +1,4 @@
-import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@mori2003/jsimgui";
+import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@czlg/jsimgui";
 import * as THREE from "three";
 
 const canvas = document.querySelector("#render-canvas");
@@ -87,7 +87,7 @@ function frame() {
 	if (ImGui.TreeNode("Other Examples")) {
 		ImGui.Bullet();
 		if (ImGui.TextLink("WebGL2")) {
-			globalThis.open("https://mori2003.github.io/jsimgui/docs/examples/webgl/", "_self");
+			globalThis.open("https://czlg.github.io/jsimgui/docs/examples/webgl/", "_self");
 		}
 		ImGui.SameLine();
 		ImGui.Text("(Clear Canvas)");
@@ -97,7 +97,7 @@ function frame() {
 
 	if (ImGui.TreeNode("Source Code")) {
 		if (ImGui.TextLink("Github")) {
-			globalThis.open("https://github.com/mori2003/jsimgui/", "_self");
+			globalThis.open("https://github.com/czlg/jsimgui/", "_self");
 		}
 		ImGui.TreePop();
 	}

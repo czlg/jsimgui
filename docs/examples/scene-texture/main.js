@@ -1,4 +1,4 @@
-import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@mori2003/jsimgui";
+import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@czlg/jsimgui";
 import * as THREE from "three";
 
 const canvas = document.querySelector("#render-canvas");

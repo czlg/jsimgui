@@ -1,6 +1,6 @@
 {
 	"$schema": "https://json.schemastore.org/package.json",
-	"name": "@mori2003/jsimgui",
+	"name": "@czlg/jsimgui",
 	"version": "0.14.0",
 	"description": "JavaScript bindings for Dear ImGui.",
 	"keywords": [
@@ -10,11 +10,11 @@
 		"webgl2",
 		"webgpu"
 	],
-	"homepage": "https://github.com/mori2003/jsimgui#readme",
-	"bugs": "https://github.com/mori2003/jsimgui/issues",
+	"homepage": "https://github.com/czlg/jsimgui#readme",
+	"bugs": "https://github.com/czlg/jsimgui/issues",
 	"license": "MIT",
-	"author": "mori2003",
-	"repository": "github:mori2003/jsimgui",
+	"author": "czlg",
+	"repository": "github:czlg/jsimgui",
 	"files": [
 		"LICENSE",
 		"README.md",

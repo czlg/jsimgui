@@ -1,4 +1,4 @@
-import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@mori2003/jsimgui";
+import { ImGui, ImGuiImplWeb, ImVec2, ImGuiCond } from "@czlg/jsimgui";
 import { Application, Color, Entity, FILLMODE_FILL_WINDOW, RESOLUTION_AUTO } from "playcanvas";
 
 const canvas = document.querySelector("#render-canvas");
