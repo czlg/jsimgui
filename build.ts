@@ -113,7 +113,7 @@ if (cfg.extensions) {
 
 const outPath = `build/loader${cfg.extensions ? "-extensions" : ""}${cfg.freetype ? "-freetype" : ""}.js`;
 const cmd = [
-	"emcc",
+	"em++",
 	...emccConfig.sources,
 	...emccConfig.includes.map((i) => `-I${i}`),
 	...emccConfig.flags,
@@ -129,7 +129,7 @@ mkdirSync("build/", { recursive: true });
 stdout.write(execSync(cmd).toString());
 
 stdout.write("Compiling TS...\n");
-stdout.write(execSync("node_modules/.bin/tsgo --project src/tsconfig.build.json").toString());
+stdout.write(execSync("node_modules\\.bin\\tsgo --project src/tsconfig.build.json").toString());
 renameSync("src/imgui/gen/imgui.js", "build/imgui.js");
 renameSync("src/imgui/gen/imgui.d.ts", "build/imgui.d.ts");
 renameSync("src/extensions/imnodes/imnodes.js", "build/imnodes.js");
@@ -145,7 +145,7 @@ writeFileSync("build/mod.js", content);
 writeFileSync("build/mod.d.ts", content);
 
 stdout.write("Formatting Files...\n");
-stdout.write(execSync("node_modules/.bin/oxfmt").toString());
+stdout.write(execSync("node_modules\\.bin\\oxfmt").toString());
 
 stdout.write("Done.\n");
 

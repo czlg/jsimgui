@@ -14,7 +14,10 @@
 	"bugs": "https://github.com/czlg/jsimgui/issues",
 	"license": "MIT",
 	"author": "czlg",
-	"repository": "github:czlg/jsimgui",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/czlg/jsimgui.git"
+	},
 	"files": [
 		"LICENSE",
 		"README.md",
